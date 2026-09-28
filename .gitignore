@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+
+# 数据
+data/
+*.json
+*.npy
+*.npz
+*.cif
+*.csv
+
+# 模型权重
+*.pth
+*.pt
+*.ckpt
+*.h5
+*.onnx
+
+
+# 输出目录
+**/training_output*/
+**/generated_*/
+**/fno_post_processing_results/
+**/generated_structure/
+**/generated_cifs_with_selection/
+**/lattice_basis/
+**/element_encoder/
+**/lattice_encoder/
+**/num_density_matrices/
+**/Z_density_matrices/
+
+# 图像/日志
+*.png
+*.jpg
+*.pdf
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# 系统
+.DS_Store
+Thumbs.db
+
