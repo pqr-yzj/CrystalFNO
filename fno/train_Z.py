@@ -1,4 +1,4 @@
-# 数密度矩阵训练
+# 电子密度矩阵训练
 
 import torch
 import torch.nn as nn
@@ -37,15 +37,15 @@ base_dir = "/data5/store1/yzj/CrystalFNO"
 # 训练数据路径
 train_lattice_dir = f"{base_dir}/data_process/lattice_encoder/train"
 train_element_dir = f"{base_dir}/data_process/element_encoder/train"
-train_density_dir = f"{base_dir}/data_process/num_density_matrices/train"
+train_density_dir = f"{base_dir}/data_process/Z_density_matrices/train"
 
 # 验证数据路径
 val_lattice_dir = f"{base_dir}/data_process/lattice_encoder/val"
 val_element_dir = f"{base_dir}/data_process/element_encoder/val"
-val_density_dir = f"{base_dir}/data_process/num_density_matrices/val"
+val_density_dir = f"{base_dir}/data_process/Z_density_matrices/val"
 
 # 输出目录
-output_dir = f"{base_dir}/fno/training_output_num"
+output_dir = f"{base_dir}/fno/training_output_Z"
 train_png_dir = f"{output_dir}/train_png"
 val_png_dir = f"{output_dir}/val_png"
 loss_png_dir = f"{output_dir}/loss_png"
